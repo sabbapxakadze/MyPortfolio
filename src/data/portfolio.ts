@@ -36,10 +36,8 @@ export const about = {
 
 export type Proof = {
   title: string;
-  /** A big number that counts from `from` to `to` when scrolled into view. */
-  count?: { from: number; to: number; suffix: string };
-  /** A big word shown instead of a number. */
-  text?: string;
+  /** The big number or word at the top of the card. */
+  value: string;
   description: string;
   /** Skill names (exactly as in `skills`) this tile lights up in the table. */
   uses: string[];
@@ -49,28 +47,28 @@ export type Proof = {
 export const proof: Proof[] = [
   {
     title: "Fast.",
-    count: { from: 3900, to: 19, suffix: " ms" },
+    value: "19 ms",
     description:
       "Sprint analytics cut from 3.9 s to 19 ms at 20,000 issues. Project deletion went from 9 s to 0.6 s.",
     uses: ["PostgreSQL", "Drizzle ORM"],
   },
   {
     title: "Tested.",
-    count: { from: 0, to: 700, suffix: "+" },
+    value: "700+",
     description:
       "Unit and API tests, plus a 280+ test Playwright suite running in CI across 4 parallel shards.",
     uses: ["GitHub Actions", "CI/CD"],
   },
   {
     title: "Secure.",
-    text: "Argon2id",
+    value: "Argon2id",
     description:
       "JWT with rotating refresh tokens, Google and GitHub sign-in, rate limiting and a strict CSP.",
     uses: ["JWT", "Argon2id", "Google/GitHub sign-in", "Rate limiting", "CSP"],
   },
   {
     title: "AI-ready.",
-    text: "MCP",
+    value: "MCP",
     description:
       "A published MCP server on npm with provenance, and an in-app RAG assistant with cited answers and prompt-injection defenses.",
     uses: [
@@ -156,7 +154,6 @@ export const experience: Experience[] = [
       "Developed and maintained features across the company's HR / employee-management dashboard (React, MUI, Redux Toolkit) and its backend API (Node.js, Express, TypeScript, MongoDB), resolving bugs across both the frontend and the data layer.",
       "Built and published an internal shared TypeScript models package consumed by both the frontend dashboard and backend API, keeping data types consistent across the fullstack codebase and reducing duplication.",
       "Designed and developed reusable components for the company's Storybook-based UI component library, translating Figma designs into production-ready, cross-platform components.",
-      "Integrated real-time features using an Elixir/Phoenix-based chat service for live messaging/notifications.",
       "Created and configured custom Claude Skills and AI agents to support development workflows, automate repetitive tasks, and provide task-specific context and instructions.",
       "Diagnosed and fixed bugs on the company's marketing site (React, Vite, TypeScript, Tailwind CSS), improving stability and UX.",
     ],

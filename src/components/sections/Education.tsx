@@ -1,7 +1,6 @@
 import { education } from "@/data/portfolio";
 import { Section } from "@/components/Section";
 import { SectionHeading } from "@/components/SectionHeading";
-import { Reveal } from "@/components/Reveal";
 import { Chip } from "@/components/Chip";
 
 export function Education() {
@@ -11,10 +10,8 @@ export function Education() {
 
       <div className="grid gap-6 md:grid-cols-2">
         {education.map((item, i) => (
-          <Reveal
-            as="article"
+          <article
             key={item.institution}
-            delay={i * 100}
             className="flex flex-col rounded-tile bg-secondary p-7 sm:p-9"
           >
             <span className="self-start rounded-full bg-background px-3 py-1 text-sm text-muted-foreground">
@@ -34,7 +31,7 @@ export function Education() {
                 <Chip key={h} className="bg-background">{h}</Chip>
               ))}
             </ul>
-          </Reveal>
+          </article>
         ))}
       </div>
     </Section>

@@ -2,8 +2,6 @@ import { useState } from "react";
 import { about, proof, skills } from "@/data/portfolio";
 import { Section } from "@/components/Section";
 import { SectionHeading } from "@/components/SectionHeading";
-import { Reveal } from "@/components/Reveal";
-import { CountUp } from "@/components/CountUp";
 import { chipBase } from "@/components/Chip";
 import { cn } from "@/lib/utils";
 
@@ -39,7 +37,7 @@ export function About() {
       <SectionHeading title="About." />
 
       <div className="grid items-start gap-10 lg:grid-cols-[1fr_20rem] lg:gap-16">
-        <Reveal className="max-w-3xl space-y-5">
+        <div className="max-w-3xl space-y-5">
           {about.paragraphs.map((p, i) => (
             <p
               key={i}
@@ -53,9 +51,9 @@ export function About() {
               {p}
             </p>
           ))}
-        </Reveal>
+        </div>
 
-        <Reveal delay={100} className="mx-auto w-full max-w-xs lg:mx-0 lg:max-w-none">
+        <div className="mx-auto w-full max-w-xs lg:mx-0 lg:max-w-none">
           <img
             src={`${import.meta.env.BASE_URL}profile.jpg`}
             alt="Saba on an evening at a snowy ice rink, leaning on a railing in front of a lit Christmas tree."
@@ -65,10 +63,10 @@ export function About() {
             decoding="async"
             className="aspect-[4/5] w-full rounded-tile object-cover object-[47%_50%] shadow-xl"
           />
-        </Reveal>
+        </div>
       </div>
 
-      <Reveal delay={100} className="mt-16">
+      <div className="mt-16">
         <h3 className="text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">
           How I build.
         </h3>
@@ -108,15 +106,7 @@ export function About() {
                   {item.title}
                 </span>
                 <span className="mt-3 block whitespace-nowrap text-5xl font-bold tracking-[-0.045em] sm:text-[3.2rem]">
-                  {item.count ? (
-                    <CountUp
-                      from={item.count.from}
-                      to={item.count.to}
-                      suffix={item.count.suffix}
-                    />
-                  ) : (
-                    item.text
-                  )}
+                  {item.value}
                 </span>
                 <span className="mt-4 block text-[15px] leading-relaxed text-muted-foreground">
                   {item.description}
@@ -125,9 +115,9 @@ export function About() {
             </li>
           ))}
         </ul>
-      </Reveal>
+      </div>
 
-      <Reveal delay={100} className="mt-14">
+      <div className="mt-14">
         <h3 className="mb-6 text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">
           Everything I use.
         </h3>
@@ -180,7 +170,7 @@ export function About() {
             </div>
           ))}
         </dl>
-      </Reveal>
+      </div>
     </Section>
   );
 }

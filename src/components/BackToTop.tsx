@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { scrollToTop } from "@/lib/smoothScroll";
 
 export function BackToTop() {
   const [visible, setVisible] = useState(false);
@@ -17,7 +16,7 @@ export function BackToTop() {
     <button
       type="button"
       aria-label="Back to top"
-      onClick={() => scrollToTop()}
+      onClick={() => window.scrollTo({ top: 0 })}
       className={cn(
         "fixed bottom-6 right-6 z-40 inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-background/80 text-foreground shadow-lg backdrop-blur transition-all hover:bg-secondary",
         visible

@@ -2,7 +2,6 @@ import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { showcase } from "@/data/portfolio";
 import { Section } from "@/components/Section";
-import { Reveal } from "@/components/Reveal";
 import { useTabKeys } from "@/hooks/useTabKeys";
 import { cn } from "@/lib/utils";
 
@@ -14,7 +13,7 @@ export function Showcase() {
 
   return (
     <Section id="flowdesc">
-      <Reveal>
+      <div>
         <p className="text-lg font-semibold text-muted-foreground">
           {showcase.eyebrow}
         </p>
@@ -94,7 +93,7 @@ export function Showcase() {
         <p className="mt-5 max-w-2xl text-[15px] text-muted-foreground">
           {shot.caption}
         </p>
-      </Reveal>
+      </div>
     </Section>
   );
 }

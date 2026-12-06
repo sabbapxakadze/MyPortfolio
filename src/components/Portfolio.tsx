@@ -8,12 +8,10 @@ import { Education } from "@/components/sections/Education";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/Footer";
 import { BackToTop } from "@/components/BackToTop";
-import { SmoothScroll } from "@/components/SmoothScroll";
 
 export default function Portfolio() {
   return (
     <div className="min-h-screen">
-      <SmoothScroll />
       <Navbar />
       <main>
         <Hero />

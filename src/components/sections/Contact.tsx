@@ -1,7 +1,6 @@
 import { ChevronRight, Mail, MapPin, Phone } from "lucide-react";
 import { profile } from "@/data/portfolio";
 import { Section } from "@/components/Section";
-import { Reveal } from "@/components/Reveal";
 
 const socials = [
   { label: "GitHub", href: profile.socials.github },
@@ -28,7 +27,7 @@ export function Contact() {
 
   return (
     <Section id="contact" tone="soft">
-      <Reveal className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
         <div>
           <h2 className="text-4xl font-bold tracking-[-0.035em] sm:text-5xl">
             Get in touch.
@@ -105,7 +104,7 @@ export function Contact() {
             ))}
           </ul>
         </div>
-      </Reveal>
+      </div>
     </Section>
   );
 }

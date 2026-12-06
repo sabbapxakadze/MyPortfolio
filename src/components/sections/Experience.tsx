@@ -3,7 +3,6 @@ import { ChevronDown } from "lucide-react";
 import { experience, type Experience as Job } from "@/data/portfolio";
 import { Section } from "@/components/Section";
 import { SectionHeading } from "@/components/SectionHeading";
-import { Reveal } from "@/components/Reveal";
 import { Chip } from "@/components/Chip";
 import { cn } from "@/lib/utils";
 
@@ -16,9 +15,7 @@ function JobTile({ job, index }: { job: Job; index: number }) {
   const shown = expanded ? job.highlights : job.highlights.slice(0, VISIBLE);
 
   return (
-    <Reveal
-      as="article"
-      delay={index * 100}
+    <article
       className="rounded-tile bg-secondary p-7 sm:p-10"
     >
       <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-2">
@@ -77,7 +74,7 @@ function JobTile({ job, index }: { job: Job; index: number }) {
           <Chip key={t} className="bg-background">{t}</Chip>
         ))}
       </ul>
-    </Reveal>
+    </article>
   );
 }
 

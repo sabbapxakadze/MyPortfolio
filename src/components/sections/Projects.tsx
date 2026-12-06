@@ -3,7 +3,6 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { projects } from "@/data/portfolio";
 import { Section } from "@/components/Section";
 import { SectionHeading } from "@/components/SectionHeading";
-import { Reveal } from "@/components/Reveal";
 import { Chip } from "@/components/Chip";
 import { useTabKeys } from "@/hooks/useTabKeys";
 import { cn } from "@/lib/utils";
@@ -17,7 +16,7 @@ export function Projects() {
     <Section id="projects" tone="soft">
       <SectionHeading title="Things I've built." />
 
-      <Reveal>
+      <div>
         <div
           role="tablist"
           aria-label="Projects"
@@ -137,7 +136,7 @@ export function Projects() {
             ))}
           </ul>
         </article>
-      </Reveal>
+      </div>
     </Section>
   );
 }
