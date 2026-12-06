@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { Showcase } from "@/components/sections/Showcase";
+import { UnderTheHood } from "@/components/sections/UnderTheHood";
 import { About } from "@/components/sections/About";
 import { Experience } from "@/components/sections/Experience";
 import { Projects } from "@/components/sections/Projects";
@@ -16,6 +17,7 @@ export default function Portfolio() {
       <main>
         <Hero />
         <Showcase />
+        <UnderTheHood />
         <About />
         <Experience />
         <Projects />

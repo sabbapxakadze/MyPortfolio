@@ -22,12 +22,24 @@ export default {
 				border: "hsl(var(--border))",
 				input: "hsl(var(--input))",
 				ring: "hsl(var(--ring))",
+				status: {
+					available: "hsl(var(--status-available))",
+				},
+				band: {
+					bg: "hsl(var(--band-bg))",
+					surface: "hsl(var(--band-surface))",
+					border: "hsl(var(--band-border))",
+					text: "hsl(var(--band-text))",
+					muted: "hsl(var(--band-muted))",
+					accent: "hsl(var(--band-accent))",
+				},
 				background: "hsl(var(--background))",
 				foreground: "hsl(var(--foreground))",
 				primary: {
 					DEFAULT: "hsl(var(--primary))",
 					foreground: "hsl(var(--primary-foreground))",
 					glow: "hsl(var(--primary-glow))",
+					ink: "hsl(var(--primary-ink))",
 				},
 				secondary: {
 					DEFAULT: "hsl(var(--secondary))",

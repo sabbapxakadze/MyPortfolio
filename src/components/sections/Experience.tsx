@@ -27,7 +27,7 @@ function JobTile({ job, index }: { job: Job; index: number }) {
         </div>
         <div className="flex items-center gap-2 text-sm text-muted-foreground">
           {job.current && (
-            <span className="rounded-full bg-primary/10 px-3 py-1 font-medium text-primary">
+            <span className="rounded-full bg-primary/10 px-3 py-1 font-medium text-primary-ink">
               Current
             </span>
           )}

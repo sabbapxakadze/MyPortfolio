@@ -34,54 +34,41 @@ export const about = {
   ],
 };
 
-export type Proof = {
-  title: string;
-  /** The big number or word at the top of the card. */
-  value: string;
-  description: string;
-  /** Skill names (exactly as in `skills`) this tile lights up in the table. */
-  uses: string[];
+// "Under the hood": measured facts only, all from the FlowDesc bullets on the CV.
+// The note under the cells (timings on a development database) comes from the FlowDesc landing page.
+export const underTheHood = {
+  title: "Under the hood.",
+  subtitle: "Numbers from building FlowDesc.",
+  facts: [
+    {
+      value: "19 ms",
+      text: "Sprint velocity analytics at 20,000 issues, down from 3.9 s.",
+    },
+    {
+      value: "0.6 s",
+      text: "Deleting a project with 20,000 issues, down from 9 s.",
+    },
+    { value: "700+", text: "Unit and API tests." },
+    {
+      value: "280+",
+      text: "Playwright browser tests, run in CI in 4 parallel shards.",
+    },
+  ],
+  note: "Timings measured on a development database.",
+  stack: [
+    "React 19",
+    "TypeScript",
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "Drizzle",
+    "Socket.IO",
+    "Zod",
+    "Playwright",
+    "GitHub Actions",
+  ],
+  repoUrl: "https://github.com/sabbapxakadze/FlowDesc",
 };
-
-// Facts only from the CV (FlowDesc.app). Keep in sync with the CV.
-export const proof: Proof[] = [
-  {
-    title: "Fast.",
-    value: "19 ms",
-    description:
-      "Sprint analytics cut from 3.9 s to 19 ms at 20,000 issues. Project deletion went from 9 s to 0.6 s.",
-    uses: ["PostgreSQL", "Drizzle ORM"],
-  },
-  {
-    title: "Tested.",
-    value: "700+",
-    description:
-      "Unit and API tests, plus a 280+ test Playwright suite running in CI across 4 parallel shards.",
-    uses: ["GitHub Actions", "CI/CD"],
-  },
-  {
-    title: "Secure.",
-    value: "Argon2id",
-    description:
-      "JWT with rotating refresh tokens, Google and GitHub sign-in, rate limiting and a strict CSP.",
-    uses: ["JWT", "Argon2id", "Google/GitHub sign-in", "Rate limiting", "CSP"],
-  },
-  {
-    title: "AI-ready.",
-    value: "MCP",
-    description:
-      "A published MCP server on npm with provenance, and an in-app RAG assistant with cited answers and prompt-injection defenses.",
-    uses: [
-      "Claude Code",
-      "OpenAI Codex",
-      "Custom Claude Skills",
-      "MCP Server Development",
-      "RAG",
-      "LLM Integration (Llama, Cloudflare Workers AI)",
-      "Postgres full-text search",
-    ],
-  },
-];
 
 export type Shot = {
   id: string;

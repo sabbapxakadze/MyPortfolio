@@ -76,7 +76,7 @@ export function Projects() {
 
             <div className="flex shrink-0 items-center gap-2 text-sm">
               {project.live && (
-                <span className="rounded-full bg-primary/10 px-3 py-1 font-medium text-primary">
+                <span className="rounded-full bg-primary/10 px-3 py-1 font-medium text-primary-ink">
                   Live
                 </span>
               )}

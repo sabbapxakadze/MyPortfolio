@@ -23,7 +23,7 @@ export function Education() {
             </h3>
             <p className="mt-1.5 text-lg text-muted-foreground">
               {item.program}
-              <span className="text-muted-foreground/70"> · {item.detail}</span>
+              <span> · {item.detail}</span>
             </p>
 
             <ul className="mt-7 flex flex-wrap gap-2">

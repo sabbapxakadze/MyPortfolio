@@ -20,7 +20,7 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "fixed inset-x-0 top-0 z-50 bg-background/80 backdrop-blur-xl backdrop-saturate-150 transition-[border-color] duration-300",
+        "fixed inset-x-0 top-0 z-50 bg-background/95 backdrop-blur-xl backdrop-saturate-150 transition-[border-color] duration-300",
         scrolled || open
           ? "border-b border-border"
           : "border-b border-transparent"

@@ -12,24 +12,24 @@ export function Hero() {
       {/* Aurora: pink, violet and blue light drifting slowly behind and beside the text. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div
-          className="animate-aurora-a absolute -right-[6%] top-[6%] h-[clamp(380px,48vw,740px)] w-[clamp(380px,48vw,740px)] rounded-full"
+          className="animate-aurora-a absolute -right-[38%] -top-[10%] xl:-right-[6%] xl:top-[6%] h-[clamp(380px,48vw,740px)] w-[clamp(380px,48vw,740px)] rounded-full"
           style={{
             background:
               "radial-gradient(circle, hsl(var(--primary) / 0.75) 0%, hsl(var(--primary) / 0.35) 38%, transparent 70%)",
           }}
         />
         <div
-          className="animate-aurora-b absolute right-[14%] top-[40%] h-[clamp(340px,42vw,660px)] w-[clamp(340px,42vw,660px)] rounded-full"
+          className="animate-aurora-b absolute right-[10%] top-[80%] xl:right-[14%] xl:top-[40%] h-[clamp(340px,42vw,660px)] w-[clamp(340px,42vw,660px)] rounded-full"
           style={{
             background:
-              "radial-gradient(circle, hsl(255 100% 66% / 0.65) 0%, hsl(255 100% 66% / 0.3) 40%, transparent 70%)",
+              "radial-gradient(circle, hsl(var(--aurora-violet) / 0.65) 0%, hsl(var(--aurora-violet) / 0.3) 40%, transparent 70%)",
           }}
         />
         <div
-          className="animate-aurora-a absolute -right-[12%] top-[50%] h-[clamp(320px,38vw,600px)] w-[clamp(320px,38vw,600px)] rounded-full"
+          className="animate-aurora-a absolute -right-[32%] top-[72%] xl:-right-[12%] xl:top-[50%] h-[clamp(320px,38vw,600px)] w-[clamp(320px,38vw,600px)] rounded-full"
           style={{
             background:
-              "radial-gradient(circle, hsl(209 100% 58% / 0.6) 0%, hsl(209 100% 58% / 0.28) 40%, transparent 70%)",
+              "radial-gradient(circle, hsl(var(--aurora-blue) / 0.6) 0%, hsl(var(--aurora-blue) / 0.28) 40%, transparent 70%)",
           }}
         />
         {/* keeps the text readable and blends the bottom edge into the page */}
@@ -104,8 +104,8 @@ export function Hero() {
             style={delay(300)}
           >
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+              <span className="absolute inline-flex h-full w-full animate-pulse-ring rounded-full bg-status-available" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-status-available" />
             </span>
             Available for opportunities
           </p>
