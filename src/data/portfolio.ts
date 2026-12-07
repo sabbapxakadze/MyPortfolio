@@ -180,7 +180,6 @@ export type Project = {
   /** Shown as a "Live" badge when the project is deployed. */
   live?: boolean;
   summary: string;
-  stats?: { value: string; label: string }[];
   points: { lead: string; text: string }[];
   stack: string[];
   /** When set, the project title in the detail panel links here. */
@@ -196,12 +195,6 @@ export const projects: Project[] = [
     url: "https://www.flowdesc.app/",
     summary:
       "Project-management SaaS (issues, board, sprints, analytics), live on Render and Neon with a Cloudflare domain, email routing and a scheduled Worker that keeps the server warm.",
-    stats: [
-      { value: "3.9s → 19ms", label: "sprint analytics at 20k issues" },
-      { value: "9s → 0.6s", label: "project deletion at 20k issues" },
-      { value: "700+", label: "unit/API tests" },
-      { value: "280+", label: "Playwright tests, 4 parallel shards" },
-    ],
     points: [
       {
         lead: "Typed monorepo",

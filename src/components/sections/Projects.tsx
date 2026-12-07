@@ -102,21 +102,6 @@ export function Projects() {
             </div>
           </div>
 
-          {project.stats && (
-            <dl className="mt-9 grid grid-cols-1 gap-3 min-[480px]:grid-cols-2 lg:grid-cols-4">
-              {project.stats.map((s) => (
-                <div key={s.label} className="rounded-2xl bg-secondary p-5">
-                  <dd className="whitespace-nowrap text-2xl font-bold tracking-[-0.03em] sm:text-3xl">
-                    {s.value}
-                  </dd>
-                  <dt className="mt-1.5 text-sm leading-snug text-muted-foreground">
-                    {s.label}
-                  </dt>
-                </div>
-              ))}
-            </dl>
-          )}
-
           <ul className="mt-9 grid gap-x-10 gap-y-4 sm:grid-cols-2">
             {project.points.map((pt) => (
               <li

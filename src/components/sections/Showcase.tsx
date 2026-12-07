@@ -139,21 +139,40 @@ export function Showcase() {
               aria-hidden="true"
               className="pointer-events-none absolute -inset-x-10 -bottom-10 -top-6 -z-0 hidden rounded-[3rem] bg-primary/10 blur-3xl dark:block"
             />
-            {(["light", "dark"] as const).map((theme) => (
-              <img
-                key={`${shot.id}-${theme}`}
-                src={`${import.meta.env.BASE_URL}flowdesc/${shot.file}-${theme}.webp`}
-                alt={shot.alt}
-                width={2560}
-                height={1600}
-                loading="lazy"
-                decoding="async"
-                className={cn(
-                  "animate-in-up relative z-10 w-full rounded-2xl border border-border shadow-2xl sm:rounded-3xl",
-                  theme === "light" ? "dark:hidden" : "hidden dark:block"
-                )}
-              />
-            ))}
+            {(["light", "dark"] as const).map((theme) => {
+              const src = `${import.meta.env.BASE_URL}flowdesc/${shot.file}-${theme}.webp`;
+              return (
+                // The whole picture links to the sharp full-size file: on a phone that opens the browser's own viewer, where pinch-zoom works.
+                <a
+                  key={`${shot.id}-${theme}`}
+                  href={src}
+                  target="_blank"
+                  rel="noreferrer"
+                  className={cn(
+                    "relative z-10 rounded-2xl sm:rounded-3xl",
+                    theme === "light" ? "block dark:hidden" : "hidden dark:block"
+                  )}
+                >
+                  <img
+                    src={src}
+                    alt={shot.alt}
+                    width={2560}
+                    height={1600}
+                    loading="lazy"
+                    decoding="async"
+                    className="animate-in-up block w-full rounded-2xl border border-border shadow-2xl sm:rounded-3xl"
+                  />
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full border border-border bg-background/85 px-3 py-1.5 text-xs font-medium text-foreground backdrop-blur md:hidden"
+                  >
+                    Open full size
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </span>
+                  <span className="sr-only"> (opens the full-size image in a new tab)</span>
+                </a>
+              );
+            })}
           </div>
         </div>
         <p className="mt-10 max-w-2xl text-[15px] text-muted-foreground">
