@@ -50,9 +50,9 @@
     --status-available: 160 84% 39%;
 
     /* "Under the hood" band: the same dark look in light and dark mode. */
-    --band-bg: 240 5% 8%;
-    --band-surface: 240 4% 10%;
-    --band-border: 240 3% 20%;
+    --band-bg: 240 5% 12%; /* clearly lighter than the dark-mode About band (7%) next to it */
+    --band-surface: 240 4% 15%;
+    --band-border: 240 3% 24%;
     --band-text: 240 11% 96%;
     --band-muted: 240 2% 66%;
     --band-accent: 333 100% 70%;
