@@ -9,6 +9,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "check": "node scripts/checks/run.mjs",
+    "check:full": "node scripts/checks/run.mjs --full",
     "predeploy": "npm run build && node scripts/copy-404.mjs",
     "deploy": "gh-pages -d dist"
   },
