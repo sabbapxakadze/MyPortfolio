@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden pb-16 pt-28"
+      className="relative flex min-h-[calc(100svh-7rem)] flex-col justify-center overflow-hidden pb-8 pt-28"
     >
       {/* Aurora: pink, violet and blue light drifting slowly behind and beside the text. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -34,7 +34,7 @@ export function Hero() {
         />
         {/* keeps the text readable and blends the bottom edge into the page */}
         <div className="absolute inset-0 bg-gradient-to-r from-background/70 via-background/10 to-transparent" />
-        <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-background to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-background to-transparent" />
       </div>
 
       <div className="container relative z-10">

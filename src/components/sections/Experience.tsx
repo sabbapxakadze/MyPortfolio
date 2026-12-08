@@ -15,9 +15,7 @@ function JobTile({ job, index }: { job: Job; index: number }) {
   const shown = expanded ? job.highlights : job.highlights.slice(0, VISIBLE);
 
   return (
-    <article
-      className="rounded-tile bg-secondary p-7 sm:p-10"
-    >
+    <article className="border-t border-border py-8 first:border-t-0 sm:rounded-tile sm:border-0 sm:bg-secondary sm:p-10">
       <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-2">
         <div>
           <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">
@@ -31,7 +29,7 @@ function JobTile({ job, index }: { job: Job; index: number }) {
               Current
             </span>
           )}
-          <span className="rounded-full bg-background px-3 py-1">
+          <span className="rounded-full bg-secondary px-3 py-1 sm:bg-background">
             {job.period}
           </span>
         </div>
@@ -71,7 +69,7 @@ function JobTile({ job, index }: { job: Job; index: number }) {
 
       <ul className="mt-8 flex flex-wrap gap-2">
         {job.stack.map((t) => (
-          <Chip key={t} className="bg-background">{t}</Chip>
+          <Chip key={t} className="bg-secondary sm:bg-background">{t}</Chip>
         ))}
       </ul>
     </article>
@@ -83,7 +81,7 @@ export function Experience() {
     <Section id="experience">
       <SectionHeading title="Where I've worked." />
 
-      <div className="grid gap-6">
+      <div className="grid gap-0 sm:gap-6">
         {experience.map((job, i) => (
           <JobTile key={job.company} job={job} index={i} />
         ))}

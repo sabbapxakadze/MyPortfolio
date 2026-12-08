@@ -374,3 +374,32 @@ export const navLinks = [
   { id: "education", label: "Education" },
   { id: "contact", label: "Contact" },
 ];
+
+export type LeetCode = {
+  url: string;
+  /** Date the numbers were read from the public profile. They go stale, so the page always shows it. */
+  asOf: string;
+  solved: number;
+  easy: number;
+  medium: number;
+  hard: number;
+  badges: string[];
+};
+
+export const leetcode: LeetCode = {
+  url: profile.socials.leetcode,
+  asOf: "8 December 2026",
+  solved: 608,
+  easy: 242,
+  medium: 332,
+  hard: 34,
+  badges: [
+    "100 Days Badge 2026",
+    "50 Days Badge 2026",
+    "100 Days Badge 2025",
+    "50 Days Badge 2025",
+    "Top Interview 150",
+    "Top 100 Liked",
+    "LeetCode 75",
+  ],
+};

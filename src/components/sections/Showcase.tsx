@@ -66,7 +66,7 @@ export function Showcase() {
   // overflow-x-clip on the section: the dark-mode glow behind the screenshot reaches 40px past the content,
   // which made the whole page wider than a phone screen.
   return (
-    <Section id="flowdesc" className="overflow-x-clip">
+    <Section id="flowdesc" className="overflow-x-clip pt-8 sm:pt-12">
       <div>
         <p className="text-lg font-semibold text-muted-foreground">
           {showcase.eyebrow}
